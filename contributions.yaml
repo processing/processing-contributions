@@ -457,7 +457,7 @@ contributions:
 - id: 26
   source: 
     http://jorgecardoso.eu/processing/MindSetProcessing/download/MindsetProcessing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: MindSet Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -499,6 +499,7 @@ contributions:
   - invalid file, 2026-04-21
   - invalid file, 2026-08-01
   - invalid file, 2026-11-29
+  - invalid file, 2026-12-06
 - id: 27
   source: http://jorgecardoso.eu/processing/ID3/ID3.txt
   status: VALID
@@ -3227,7 +3228,7 @@ contributions:
 - id: 164
   source: 
     http://jorgecardoso.eu/processing/eyetribeprocessing/download/EyeTribeProcessing.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: Eye Tribe for Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -5834,7 +5835,7 @@ contributions:
     - Data
 - id: 271
   source: https://www.robertesler.com/software/Pd4P3.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Pd4P3
   authors: '[Robert Esler](https://www.robertesler.com)'
@@ -5946,6 +5947,7 @@ contributions:
   - url timeout, 2026-11-08
   - url timeout, 2026-11-11
   - invalid file, 2026-11-27
+  - url timeout, 2026-12-06
   previousVersions:
   - 0.1.1
   modes:
@@ -7131,7 +7133,7 @@ contributions:
   source: 
     https://github.com/trackme518/ResonanceSpatialAudio/releases/latest/download/ResonanceAudio.txt
   name: ResonanceAudio
-  authors: '[L. Leischner](https://github.com/trackme518)'
+  authors: '[V. Leischner](https://github.com/trackme518)'
   url: https://github.com/trackme518/ResonanceSpatialAudio
   categories:
   - 3D
@@ -7142,11 +7144,11 @@ contributions:
     binaural rendering for headphones, 1st/2nd/3rd order Ambisonics B-format 
     output (ACN/SN3D), and Ambisonics-to-loudspeaker decoding from precomputed 
     matrices. Room reflections and reverb can be enabled or disabled. Integrates
-    with the Processing Sound library and includes ASIO output examples. 
-    Windows, macOS (Intel and Apple Silicon), and Linux (x64 and arm64) are 
-    supported.
-  version: '101'
-  prettyVersion: 1.1.0
+    with the Processing Sound library and includes ASIO output examples. Windows
+    (x64 and arm64), macOS (Intel and Apple Silicon), and Linux (x64 and arm64) 
+    are supported.
+  version: '102'
+  prettyVersion: 1.2.0
   minRevision: 0
   maxRevision: 0
   modes:
@@ -7155,3 +7157,5 @@ contributions:
     https://github.com/trackme518/ResonanceSpatialAudio/releases/latest/download/ResonanceAudio.zip
   previousVersions:
   - 1.1.0
+  - 1.1.0
+  lastUpdated: 2026-12-06T04:47:15+0000
