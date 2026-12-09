@@ -457,7 +457,7 @@ contributions:
 - id: 26
   source: 
     http://jorgecardoso.eu/processing/MindSetProcessing/download/MindsetProcessing.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: MindSet Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -611,7 +611,7 @@ contributions:
     https://studioijeoma.com/processing/ijeomamotion/download/ijeomamotion.txt
 - id: 34
   source: http://www.deadpixel.ca/keystone/download/keystone.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Keystone
   authors: '[David Bouchard](http://www.deadpixel.ca)'
@@ -634,6 +634,7 @@ contributions:
   - url timeout, 2026-02-19
   - url timeout, 2026-03-08
   - url timeout, 2026-07-14
+  - url timeout, 2026-12-09
 - id: 35
   source: http://www.erase.net/projects/processing-sc/files/processing-sc.txt
   status: VALID
@@ -891,7 +892,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 47
   source: http://transmote.com/nest/download/Nest.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Nest
   authors: '[Eric Socolofsky](http://transmote.com/)'
@@ -917,6 +918,7 @@ contributions:
   - url timeout, 2026-02-19
   - url timeout, 2026-03-08
   - url timeout, 2026-07-14
+  - url timeout, 2026-12-09
 - id: 48
   source: ' http://kenai.com/downloads/l-system-utilities/lsystem.txt '
   status: BROKEN
@@ -1128,7 +1130,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 58
   source: http://www.sojamo.de/libraries/controlP5/controlP5.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: ControlP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
@@ -1147,6 +1149,8 @@ contributions:
   override:
     categories:
     - GUI
+  log:
+  - url timeout, 2026-12-09
 - id: 59
   source: ' http://thomasdiewald.at/processing/libraries/dLibs_freenect/download/dLibs_freenect.txt '
   status: BROKEN
@@ -1379,7 +1383,7 @@ contributions:
   - url timeout, 2026-02-08
 - id: 72
   source: http://sojamo.de/libraries/oscp5/oscP5.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: oscP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
@@ -1397,6 +1401,9 @@ contributions:
   override:
     categories:
     - Data
+  log:
+  - file not found, status code 500 returned for url 
+    http://sojamo.de/libraries/oscp5/oscP5.txt, 2026-12-09
 - id: 73
   source: http://ubaa.net/shared/processing/udp/udp.txt
   status: VALID
