@@ -611,7 +611,7 @@ contributions:
     https://studioijeoma.com/processing/ijeomamotion/download/ijeomamotion.txt
 - id: 34
   source: http://www.deadpixel.ca/keystone/download/keystone.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: Keystone
   authors: '[David Bouchard](http://www.deadpixel.ca)'
@@ -892,7 +892,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 47
   source: http://transmote.com/nest/download/Nest.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: Nest
   authors: '[Eric Socolofsky](http://transmote.com/)'
@@ -1130,7 +1130,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 58
   source: http://www.sojamo.de/libraries/controlP5/controlP5.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: ControlP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
@@ -1383,7 +1383,7 @@ contributions:
   - url timeout, 2026-02-08
 - id: 72
   source: http://sojamo.de/libraries/oscp5/oscP5.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: oscP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
