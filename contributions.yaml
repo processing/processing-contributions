@@ -457,7 +457,7 @@ contributions:
 - id: 26
   source: 
     http://jorgecardoso.eu/processing/MindSetProcessing/download/MindsetProcessing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: MindSet Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -501,6 +501,7 @@ contributions:
   - invalid file, 2026-11-29
   - invalid file, 2026-12-06
   - invalid file, 2026-12-08
+  - invalid file, 2026-12-11
 - id: 27
   source: http://jorgecardoso.eu/processing/ID3/ID3.txt
   status: VALID
