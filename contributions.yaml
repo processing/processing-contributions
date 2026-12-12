@@ -7181,3 +7181,24 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-11T22:40:00+0000
+  type: library
+  source: 
+    https://github.com/hype/HYPE_Processing/releases/latest/download/HYPE.txt
+  name: HYPE
+  authors: '[Joshua Davis](https://github.com/hype/)'
+  url: https://www.hypeframework.io/
+  categories:
+  - Animation
+  sentence: A collection of classes that performs the heavy lifting for you by 
+    writing a minimal amount of code.
+  paragraph: '[www.hypeframework.io](https://www.hypeframework.io/)'
+  version: 4
+  prettyVersion: 2.1.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/hype/HYPE_Processing/releases/latest/download/HYPE.zip
