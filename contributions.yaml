@@ -7181,3 +7181,25 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-12T23:50:15+0000
+  type: library
+  source: https://github.com/trackme518/BLEP/releases/latest/download/BLEP.txt
+  name: BLEP
+  authors: V. Leischner
+  url: https://github.com/trackme518/BLEP
+  categories:
+  - Hardware
+  sentence: Bluetooth Low Energy for scanning, connecting and exchanging data 
+    with BLE devices.
+  paragraph: Talks to Bluetooth Low Energy peripherals from a sketch through a 
+    small blocking API and callbacks. Works on macOS, Windows and Linux; needs 
+    Bluetooth permission on macOS.
+  version: 1
+  prettyVersion: 0.1.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  license: MIT
+  download: https://github.com/trackme518/BLEP/releases/latest/download/BLEP.zip
