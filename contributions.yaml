@@ -7181,3 +7181,25 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-12T17:30:52+0000
+  type: examples
+  source: 
+    https://github.com/fuzailhs/SpaceShipJourney/releases/latest/download/RocketJourney.txt
+  name: Rocket Journey
+  authors: Fuzail Syed
+  url: https://github.com/fuzailhs/SpaceShipJourney
+  categories:
+  - Animation
+  sentence: Explore a neon city in an interactive synthwave rocket scene.
+  paragraph: Click the sun or moon area to transition between day and night. Use
+    the UP and DOWN arrow keys to change the rockets forward-motion effect.
+  version: 1
+  prettyVersion: '1.0'
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  Processing: Examples package metadata (UTF-8)
+  download: 
+    https://github.com/fuzailhs/SpaceShipJourney/releases/latest/download/RocketJourney.zip
