@@ -7181,3 +7181,25 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-12T17:56:21+0000
+  type: library
+  source: 
+    https://github.com/trackme518/Physics2D/releases/latest/download/Physics2D.txt
+  name: Physics2D
+  authors: V. Leischner
+  url: https://trackme518.github.io/Physics2D/
+  categories:
+  - Simulation
+  sentence: 2D rigid body physics for Processing, based on Box2D.
+  paragraph: Create boxes, circles, polygons and joints, simulate them with the 
+    fast and battle tested Box2D engine and draw everything with a single line 
+    of code. Supports collisions, sensors, motors, springs and mouse dragging.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/trackme518/Physics2D/releases/latest/download/Physics2D.zip
