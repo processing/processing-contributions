@@ -7183,3 +7183,29 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-14T19:12:58+0000
+  type: library
+  source: 
+    https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.txt
+  name: TarosTarot
+  authors: '[Taros Tarot](https://tarostarot.com/)'
+  url: https://tarostarot.com/developers
+  categories:
+  - Data
+  - Utilities
+  sentence: Offline 78-card Rider-Waite-Smith tarot deck, deterministic UTC 
+    daily draw, and spread generator for Processing sketches.
+  paragraph: Provides all 78 Rider-Waite-Smith tarot cards (22 Major Arcana and 
+    56 Minor Arcana) with upright and reversed meanings, thematic keywords, 
+    deterministic UTC daily card draws, three-card Past/Present/Future spreads, 
+    10-card Celtic Cross spreads, and suit/keyword queries with zero external 
+    network dependencies.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
