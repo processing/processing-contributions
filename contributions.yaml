@@ -7183,3 +7183,24 @@ contributions:
   previousVersions:
   - 1.1.0
   - 1.1.0
+- id: 318
+  status: VALID
+  dateAdded: 2026-12-15T11:20:19+0000
+  type: library
+  source: 
+    https://github.com/joshgiesbrecht/TermText/releases/latest/download/TermText.txt
+  name: TermText
+  authors: '[Josh Giesbrecht](https://thoughtlost.org)'
+  url: https://thoughtlost.org/termtext
+  categories:
+  - Typography
+  sentence: A terminal-style monospaced text box with simple line wrapping and 
+    color support.
+  paragraph: ''
+  version: 1
+  prettyVersion: 1alpha
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/joshgiesbrecht/TermText/releases/latest/download/TermText.zip
