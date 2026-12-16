@@ -46,7 +46,7 @@ contributions:
     https://www.carljohanrosen.com/processing/images/cellnoise-latest.txt%20
 - id: 3
   source: https://dev.benedikt-gross.de/libraries/Ani/Ani-latest.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Ani
   authors: '[Benedikt Gross](http://benedikt-gross.de/)'
@@ -65,6 +65,7 @@ contributions:
     - Animation
   log:
   - url timeout, 2026-01-25
+  - url timeout, 2026-12-16
 - id: 4
   source: http://staff.city.ac.uk/~jwo/giCentre/utils/gicentreUtils.txt
   status: BROKEN
@@ -1132,7 +1133,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 58
   source: http://www.sojamo.de/libraries/controlP5/controlP5.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: ControlP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
@@ -1155,6 +1156,8 @@ contributions:
   - url timeout, 2026-12-09
   - file not found, status code 404 returned for url 
     http://www.sojamo.de/libraries/controlP5/controlP5.txt, 2026-12-13
+  - file not found, status code 404 returned for url 
+    http://www.sojamo.de/libraries/controlP5/controlP5.txt, 2026-12-16
 - id: 59
   source: ' http://thomasdiewald.at/processing/libraries/dLibs_freenect/download/dLibs_freenect.txt '
   status: BROKEN
@@ -1387,7 +1390,7 @@ contributions:
   - url timeout, 2026-02-08
 - id: 72
   source: http://sojamo.de/libraries/oscp5/oscP5.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: oscP5
   authors: '[Andreas Schlegel](http://www.sojamo.de/)'
@@ -1408,6 +1411,8 @@ contributions:
   log:
   - file not found, status code 500 returned for url 
     http://sojamo.de/libraries/oscp5/oscP5.txt, 2026-12-09
+  - file not found, status code 404 returned for url 
+    http://sojamo.de/libraries/oscp5/oscP5.txt, 2026-12-16
 - id: 73
   source: http://ubaa.net/shared/processing/udp/udp.txt
   status: VALID
@@ -2193,7 +2198,7 @@ contributions:
 - id: 115
   source: 
     http://s176381904.onlinehome.fr/processing/SignalFilter/download/signalFilter.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Signal Filter
   authors: '[Raphael de Courville](https://vimeo.com/sableraf/)'
@@ -2217,6 +2222,9 @@ contributions:
   - file not found, status code 500 returned for url 
     http://s176381904.onlinehome.fr/processing/SignalFilter/download/signalFilter.txt,
     2026-01-25
+  - file not found, status code 404 returned for url 
+    http://s176381904.onlinehome.fr/processing/SignalFilter/download/signalFilter.txt,
+    2026-12-16
 - id: 116
   source: ' https://github.com/prisonerjohn/NextText/releases/download/latest/NextText.txt '
   status: DEPRECATED
@@ -7197,13 +7205,16 @@ contributions:
   sentence: A terminal-style monospaced text box with simple line wrapping and 
     color support.
   paragraph: ''
-  version: 1
+  version: '1'
   prettyVersion: 1alpha
   minRevision: 0
   maxRevision: 0
   modes:
   download: 
     https://github.com/joshgiesbrecht/TermText/releases/latest/download/TermText.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - 1alpha
 - id: 319
   status: VALID
   dateAdded: 2026-12-15T15:24:32+0000
@@ -7226,13 +7237,16 @@ contributions:
     SPL-versus-distance curves on a log axis and concentric dB contour diagrams 
     in a sketch or an offscreen PGraphics. It is an estimate for teaching and 
     planning, not a replacement for a calibrated sound level meter.
-  version: 1
+  version: '1'
   prettyVersion: 1.0.0
   minRevision: 1285
   maxRevision: 0
   modes:
   download: 
     https://github.com/bosshorncom-cmd/train-horn-spl-processing/releases/latest/download/TrainHornSPL.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - 1.0.0
 - id: 320
   status: VALID
   dateAdded: 2026-12-15T16:02:08+0000
@@ -7247,13 +7261,16 @@ contributions:
   sentence: A collection of classes that performs the heavy lifting for you by 
     writing a minimal amount of code.
   paragraph: '[www.hypeframework.io](https://www.hypeframework.io/)'
-  version: 4
+  version: '4'
   prettyVersion: 2.1.0
   minRevision: 0
   maxRevision: 0
   modes:
   download: 
     https://github.com/hype/HYPE_Processing/releases/latest/download/HYPE.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - 2.1.0
 - id: 321
   status: VALID
   dateAdded: 2026-12-15T16:46:59+0000
@@ -7267,8 +7284,8 @@ contributions:
   - Animation
   sentence: Explore a neon city in an interactive synthwave rocket scene.
   paragraph: Click the sun or moon area to transition between day and night. Use
-    the UP and DOWN arrow keys to change the rockets forward-motion effect.
-  version: 1
+    the UP and DOWN arrow keys to change the rocket's forward-motion effect.
+  version: '1'
   prettyVersion: '1.0'
   minRevision: 0
   maxRevision: 0
@@ -7276,6 +7293,9 @@ contributions:
   Processing: Examples package metadata (UTF-8)
   download: 
     https://github.com/fuzailhs/SpaceShipJourney/releases/latest/download/RocketJourney.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - '1.0'
 - id: 322
   status: VALID
   dateAdded: 2026-12-15T16:59:27+0000
@@ -7291,13 +7311,16 @@ contributions:
   paragraph: Create boxes, circles, polygons and joints, simulate them with the 
     fast and battle tested Box2D engine and draw everything with a single line 
     of code. Supports collisions, sensors, motors, springs and mouse dragging.
-  version: 2
+  version: '2'
   prettyVersion: 1.0.1
   minRevision: 0
   maxRevision: 0
   modes:
   download: 
     https://github.com/trackme518/Physics2D/releases/latest/download/Physics2D.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - 1.0.1
 - id: 323
   status: VALID
   dateAdded: 2026-12-15T17:38:04+0000
@@ -7317,10 +7340,13 @@ contributions:
     deterministic UTC daily card draws, three-card Past/Present/Future spreads, 
     10-card Celtic Cross spreads, and suit/keyword queries with zero external 
     network dependencies.
-  version: 1
+  version: '1'
   prettyVersion: 1.0.0
   minRevision: 0
   maxRevision: 0
   modes:
   download: 
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
+  lastUpdated: 2026-12-16T04:46:54+0000
+  previousVersions:
+  - 1.0.0
