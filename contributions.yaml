@@ -896,7 +896,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 47
   source: http://transmote.com/nest/download/Nest.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: Nest
   authors: '[Eric Socolofsky](http://transmote.com/)'
@@ -6916,8 +6916,8 @@ contributions:
     applications. This can be handled from within the Processing IDE at `Umfeld 
     > Install Dependencies`. See 
     https://codeberg.org/Umfeld/umfeld-processing-mode for more information.
-  version: '430'
-  prettyVersion: 1.5.4
+  version: '431'
+  prettyVersion: 1.5.5
   minRevision: 1295
   maxRevision: 0
   modes:
@@ -6933,9 +6933,10 @@ contributions:
   - 1.3.0
   - 1.4.0
   - 1.5.3
+  - 1.5.4
   log:
   - url timeout, 2026-07-20
-  lastUpdated: 2026-12-18T04:47:11+0000
+  lastUpdated: 2026-12-19T04:47:00+0000
 - id: 308
   status: VALID
   dateAdded: 2026-07-24T20:00:30+0000
