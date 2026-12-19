@@ -7359,3 +7359,28 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-19T04:04:50+0000
+  type: library
+  source: 
+    https://github.com/Paymos-labs/processing-paymos/releases/latest/download/Paymos.txt
+  name: Paymos
+  authors: '[Paymos Labs](https://paymos.io)'
+  url: https://paymos.io/docs/server-sdks
+  categories:
+  - Data
+  sentence: Canonical HMAC-SHA256 request signing and offline webhook 
+    verification for Paymos crypto payments.
+  paragraph: 'Zero-dependency Processing 4 library for Paymos (https://api.paymos.io):
+    canonical HMAC-SHA256 request signing, RFC 3986 query canonicalization, constant-time
+    offline X-Webhook-Signature verification with secret rotation, checkout URL validation,
+    linear-time secret redaction, and RFC 9457 ProblemDetails parsing for custodial
+    stablecoin (USDT, USDC, USD1, DAI) and gold-backed XAUT payment integrations.'
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 1293
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/Paymos-labs/processing-paymos/releases/latest/download/Paymos.zip
