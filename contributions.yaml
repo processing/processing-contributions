@@ -7382,3 +7382,24 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-21T22:36:10+0000
+  type: library
+  source: 
+    https://github.com/poyeshsoftware/TurnTrace/releases/latest/download/TurnTrace.txt
+  name: TurnTrace
+  authors: '[Poyesh Software](https://github.com/poyeshsoftware)'
+  url: https://github.com/poyeshsoftware/TurnTrace
+  categories:
+  - Data
+  sentence: Draw interactive step charts for irregularly timed events.
+  paragraph: Preserve true event spacing, inspect the active value by mouse 
+    position and export chart vertices to custom renderers.
+  version: 1
+  prettyVersion: 0.1.0
+  minRevision: 1294
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/poyeshsoftware/TurnTrace/releases/latest/download/TurnTrace.zip
