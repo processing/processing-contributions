@@ -7382,3 +7382,32 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-24T15:17:55+0000
+  type: library
+  source: 
+    https://github.com/TaroSchenker/processing-tattoo-stencil/releases/latest/download/TattooStencil.txt
+  name: TattooStencil
+  authors: '[DesignMyInk](https://designmyink.com/)'
+  url: https://designmyink.com/tools/tattoo-stencil-maker
+  categories:
+  - Geometry
+  sentence: Thermal-stencil DPI sizing, cylindrical limb-wrap projections, 
+    needle line-weight longevity floors, and radial mandala guides for 
+    Processing.
+  paragraph: Zero-dependency Java 11+ Processing 4 library for tattoo artists, 
+    generative illustrators, and computational design sketches. Converts 
+    physical dimensions (in/cm) to 150/300/600 DPI canvases, computes Spirit 
+    Legal (8.5x14 in), US Letter, and ISO A4 thermal sheet tiling, models 
+    cylindrical limb-wrap arc angles, front-visible chord width, foreshortening,
+    and relief-cut thresholds, evaluates 3RL-14RS needle negative-space floors, 
+    and generates radial mandala/dotwork coordinates ready for 
+    beginShape()/vertex().
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/TaroSchenker/processing-tattoo-stencil/releases/latest/download/TattooStencil.zip
