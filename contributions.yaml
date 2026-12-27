@@ -7394,3 +7394,27 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-27T15:34:29+0000
+  type: library
+  source: 
+    https://github.com/ello-lithuania/processing-cut-plan/releases/latest/download/CutPlan.txt
+  name: CutPlan
+  authors: '[Dirbtuvems.lt](https://dirbtuvems.lt/)'
+  url: https://github.com/ello-lithuania/processing-cut-plan
+  categories:
+  - Fabrication
+  - Geometry
+  sentence: Lays rectangular parts out on sheets of plywood or any flat material
+    and draws the cutting plan.
+  paragraph: Every layout can be made with straight edge-to-edge cuts and leaves
+    room for the width of the saw blade. Parts can be turned, or kept upright to
+    follow the grain. Works offline, with no other libraries.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 1285
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/ello-lithuania/processing-cut-plan/releases/latest/download/CutPlan.zip
