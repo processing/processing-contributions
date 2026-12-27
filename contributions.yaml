@@ -7394,3 +7394,27 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-27T15:35:37+0000
+  type: library
+  source: 
+    https://github.com/ello-lithuania/processing-bed-plan/releases/latest/download/BedPlan.txt
+  name: BedPlan
+  authors: '[Sodybai.lt](https://sodybai.lt/)'
+  url: https://github.com/ello-lithuania/processing-bed-plan
+  categories:
+  - Geometry
+  - Utilities
+  sentence: Lays plants out in a garden bed at the spacing you choose, counts 
+    them and draws the bed from above.
+  paragraph: Crops follow each other along the bed in straight or staggered 
+    rows, and every plant keeps its position so you can animate or export it. 
+    Works offline, with no other libraries.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 1285
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/ello-lithuania/processing-bed-plan/releases/latest/download/BedPlan.zip
