@@ -7394,3 +7394,27 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-27T15:36:07+0000
+  type: library
+  source: 
+    https://github.com/ello-lithuania/processing-year-wheel/releases/latest/download/YearWheel.txt
+  name: YearWheel
+  authors: '[Dovanasuvardu.lt](https://dovanasuvardu.lt/)'
+  url: https://github.com/ello-lithuania/processing-year-wheel
+  categories:
+  - Data
+  - Typography
+  sentence: Draws a year as a wheel of days and marks birthdays, name days and 
+    other dates on it.
+  paragraph: Includes the Lithuanian name day calendar, so names can be looked 
+    up by date and dates by name. Month names follow the language you choose. 
+    Works offline, with no other libraries.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 1285
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/ello-lithuania/processing-year-wheel/releases/latest/download/YearWheel.zip
