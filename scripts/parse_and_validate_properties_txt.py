@@ -106,13 +106,16 @@ def set_output_error(msg):
         f.write(f'error={msg}')
 
 
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument('type', choices=('library', 'tool', 'mode', 'examples'))
+    parser.add_argument('url')
+    return parser.parse_args(argv)
+
+
 if __name__ == "__main__":
     # this is used by github workflow, on new contributions. Use strong validation.
-    # Add type to object
-    parser = argparse.ArgumentParser()
-    parser.add_argument('type')
-    parser.add_argument('url')
-    args = parser.parse_args()
+    args = parse_args()
 
     type_ = args.type
     url = args.url
