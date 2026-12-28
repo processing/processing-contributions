@@ -7397,3 +7397,26 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-28T16:54:32+0000
+  type: library
+  source: 
+    https://github.com/poyeshsoftware/board-lattice/releases/latest/download/BoardLattice.txt
+  name: Board Lattice
+  authors: '[Poyesh Software](https://github.com/poyeshsoftware)'
+  url: https://github.com/poyeshsoftware/board-lattice
+  categories:
+  - Geometry
+  sentence: Find and navigate cells on rotated, reflected and zoomed grids in 
+    Processing sketches.
+  paragraph: Draw coordinate overlays, pick triangular points, and move a 
+    keyboard cursor in screen directions. Includes inverse mapping and two 
+    interactive sketches.
+  version: 2
+  prettyVersion: 1.0.1
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/poyeshsoftware/board-lattice/releases/latest/download/BoardLattice.zip
