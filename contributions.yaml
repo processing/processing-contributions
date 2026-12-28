@@ -6934,7 +6934,7 @@ contributions:
   - 0.7.0
   prettyversion: 0.2.0
 - id: 307
-  status: VALID
+  status: BROKEN
   dateAdded: 2026-06-29T10:23:49+0000
   type: mode
   source: 
@@ -6971,6 +6971,9 @@ contributions:
   - 1.5.4
   log:
   - url timeout, 2026-07-20
+  - file not found, status code 502 returned for url 
+    https://codeberg.org/Umfeld/umfeld-processing-mode/releases/download/latest/UmfeldMode.txt,
+    2026-12-28
 - id: 308
   status: VALID
   dateAdded: 2026-07-24T20:00:30+0000
