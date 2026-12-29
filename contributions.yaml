@@ -1513,7 +1513,7 @@ contributions:
   - url timeout, 2026-10-15
 - id: 80
   source: http://cloud.brendandawes.com/dawesometoolkit/dawesometoolkit.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Dawesome Toolkit
   authors: '[Brendan Dawes](http://www.brendandawes.com/)'
@@ -1559,6 +1559,7 @@ contributions:
   - invalid file, 2026-12-17
   - url timeout, 2026-12-20
   - invalid file, 2026-12-26
+  - url timeout, 2026-12-29
 - id: 81
   source: ' http://ubaa.net/shared/processing/opencv/download/opencv.txt '
   status: BROKEN
@@ -2044,7 +2045,7 @@ contributions:
 - id: 106
   source: 
     http://www.thecloudlab.org/processing/download/ComputationalGeometry.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Computational Geometry
   authors: '[Mark Collins & Toru Hasegawa](http://thecloudlab.org)'
@@ -2089,6 +2090,7 @@ contributions:
   - invalid file, 2026-12-17
   - url timeout, 2026-12-20
   - invalid file, 2026-12-26
+  - url timeout, 2026-12-29
 - id: 107
   source: https://dl.dropboxusercontent.com/u/6030446/punktiert/punktiert.txt
   status: BROKEN
@@ -2362,7 +2364,7 @@ contributions:
     http://galsasson.com/tweakmode/tweakmode.txt%20
 - id: 123
   source: http://igeo.jp/igeo.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: iGeo
   authors: '[Satoru Sugihara](http://atlv.org/)'
@@ -2406,6 +2408,7 @@ contributions:
   - invalid file, 2026-12-17
   - url timeout, 2026-12-20
   - invalid file, 2026-12-26
+  - url timeout, 2026-12-29
 - id: 124
   source: ' http://download.processing.org/pdeX.txt '
   status: BROKEN
@@ -3219,7 +3222,7 @@ contributions:
     categories:
 - id: 161
   source: http://codigogenerativo.com/KinectPV2.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Kinect v2 for Processing
   authors: '[Thomas Sanchez Lengeling](http://codigogenerativo.com/)'
@@ -3240,6 +3243,7 @@ contributions:
   - url timeout, 2025-02-16
   - invalid file, 2025-04-07
   - url timeout, 2026-07-21
+  - url timeout, 2026-12-29
 - id: 162
   source: 
     https://github.com/joelmoniz/REPLmode/releases/download/latest/REPLMode.txt
@@ -6934,7 +6938,7 @@ contributions:
   - 0.7.0
   prettyversion: 0.2.0
 - id: 307
-  status: BROKEN
+  status: VALID
   dateAdded: 2026-06-29T10:23:49+0000
   type: mode
   source: 
