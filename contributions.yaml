@@ -7401,3 +7401,26 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-30T23:02:53+0000
+  type: mode
+  source: 
+    https://github.com/llamasjc/processing-rust/releases/latest/download/RustMode.txt
+  name: Rust Mode
+  authors: '[Jose Llamas](https://github.com/llamasjc)'
+  url: https://github.com/llamasjc/processing-rust
+  categories:
+  - Other
+  sentence: Write Processing sketches in Rust.
+  paragraph: 'Write sketches in Rust with the Processing API you already know: setup(),
+    draw(), ellipse(), mouse_x(). Two renderers, a CPU one that works everywhere and
+    libprocessing on your graphics card. The engine comes precompiled, so Run is quick,
+    and if Rust isnt installed yet Rust Mode offers to install it.'
+  version: 2
+  prettyVersion: 0.1.5
+  minRevision: 1270
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/llamasjc/processing-rust/releases/latest/download/RustMode.zip
