@@ -7401,3 +7401,28 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-30T23:02:59+0000
+  type: mode
+  source: 
+    https://github.com/llamasjc/processing-lua/releases/latest/download/LuaMode.txt
+  name: Lua Mode
+  authors: '[Jose Llamas](https://github.com/llamasjc)'
+  url: https://github.com/llamasjc/processing-lua
+  categories:
+  - Other
+  sentence: Write Processing sketches in Lua, and run them in the IDE, LOVE2D or
+    Roblox from the same file.
+  paragraph: 'Write sketches in Lua with the Processing API you already know: size(),
+    ellipse(), mouseX, draw(). They run right away with the runner that comes in the
+    zip, nothing else to install. Two renderers, a CPU one that works everywhere and
+    libprocessing on your graphics card. You can also export the same sketch to LOVE2D
+    or a Roblox LocalScript.'
+  version: 2
+  prettyVersion: 0.1.3
+  minRevision: 1280
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/llamasjc/processing-lua/releases/latest/download/LuaMode.zip
