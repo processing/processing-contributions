@@ -7401,3 +7401,25 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-30T23:02:52+0000
+  type: mode
+  source: 
+    https://github.com/llamasjc/processing-scheme/releases/latest/download/SchemeMode.txt
+  name: Scheme Mode
+  authors: '[Jose Llamas](https://github.com/llamasjc)'
+  url: https://github.com/llamasjc/processing-scheme
+  categories:
+  - Other
+  sentence: Write Processing sketches in Scheme.
+  paragraph: 'Write sketches in Scheme with the Processing API you already know: setup,
+    draw, ellipse, mouse-x. Scheme Mode turns them into Python and runs them on libprocessing,
+    on your graphics card. Python comes in the zip, so theres nothing else to install.'
+  version: 2
+  prettyVersion: 0.1.4
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/llamasjc/processing-scheme/releases/latest/download/SchemeMode.zip
