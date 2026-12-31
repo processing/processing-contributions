@@ -7404,3 +7404,25 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2026-12-31T09:48:04+0000
+  type: library
+  source: 
+    https://github.com/kantiai/kanti-tts-processing/releases/latest/download/KantiTinyTTS.txt
+  name: Kanti Tiny Text to Speech
+  authors: '[Kanti AI](https://kantiai.com/?utm_source=processing&utm_medium=listing)'
+  url: https://github.com/kantiai/kanti-tts-processing
+  categories:
+  - Sound
+  sentence: A small English voice that speaks offline in your sketch, 254 KB.
+  paragraph: Offline text to speech (TTS). Call speak() and the sketch keeps 
+    drawing while the voice plays, or call sayFloats() for the samples to draw 
+    or process. No server and no API key. English only.
+  version: 1
+  prettyVersion: 1.0.1
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/kantiai/kanti-tts-processing/releases/latest/download/KantiTinyTTS.zip
