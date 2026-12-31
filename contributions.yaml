@@ -2941,7 +2941,7 @@ contributions:
     - Video & Vision
 - id: 149
   source: http://www.magicandlove.com/software/Kinect4WinSDK.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Kinect4WinSDK
   authors: '[Bryan Chung](http://www.magicandlove.com)'
@@ -2985,6 +2985,7 @@ contributions:
   - invalid file, 2026-10-04
   - invalid file, 2026-11-27
   - invalid file, 2026-12-12
+  - url timeout, 2026-12-31
 - id: 150
   source: 
     https://github.com/processing/processing-video/releases/download/latest-processing3/video.txt
@@ -6911,8 +6912,8 @@ contributions:
     ellipse(), mouseX, draw(). They compile to a native program with g++. Two renderers,
     OpenGL and libprocessing on your graphics card. Runs on Linux, macOS and Windows,
     and offers to install what it needs the first time.'
-  version: '19'
-  prettyVersion: 1.0.0
+  version: '21'
+  prettyVersion: 1.0.3
   minRevision: 1280
   maxRevision: 0
   modes:
@@ -6936,7 +6937,9 @@ contributions:
   - 0.6.0
   - 0.6.1
   - 0.7.0
+  - 1.0.0
   prettyversion: 0.2.0
+  lastUpdated: 2026-12-31T04:46:59+0000
 - id: 307
   status: VALID
   dateAdded: 2026-06-29T10:23:49+0000
