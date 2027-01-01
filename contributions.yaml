@@ -7415,3 +7415,25 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2027-01-01T11:06:04+0000
+  type: library
+  source: 
+    https://github.com/automatio-co/automatio-processing/releases/latest/download/Automatio.txt
+  name: Automatio
+  authors: '[Automatio](https://automatio.ai)'
+  url: https://automatio.ai
+  categories:
+  - Data
+  sentence: Asks a question on the web and returns text or a table to draw.
+  paragraph: A large language model at automatio.ai searches the web and answers
+    with text, or with a processing.data.Table for a chart. The sketch keeps 
+    drawing while it waits. Needs an API key from automatio.ai, free to start.
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 1283
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/automatio-co/automatio-processing/releases/latest/download/Automatio.zip
