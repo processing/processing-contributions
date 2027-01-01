@@ -4,9 +4,8 @@ Creates the json files in the sources folder from the contributions.yaml file.
 
 import json
 import pathlib
+import re
 import shutil
-
-from utils import get_valid_contributions
 
 json_fields_library = [
     'name', 'authors', 'url', 'categories', 'sentence', 'paragraph', 'imports',
@@ -50,8 +49,11 @@ def to_sources_dict(contribution_dict):
       for field in json_fields_mode if field in contribution_dict
     }
 
-  # put authors in list
-  sources_dict['authors'] = [sources_dict['authors']] if sources_dict['authors'] else sources_dict['authors']
+  authors = sources_dict['authors']
+  if authors:
+    authors = re.sub(r'\]\(([\w.+-]+@[\w.-]+\.\w+)\)', r'](mailto:\1)', authors)
+    authors = re.sub(r'\]\(www\.', '](https://www.', authors)
+    sources_dict['authors'] = [authors]
 
   sources_dict['packages'] = [
     {
@@ -75,6 +77,8 @@ def write_json_for_each_contribution_in_list(all_contributions, folder_path):
 
 
 if __name__ == "__main__":
+  from utils import get_valid_contributions
+
   sources_folder = pathlib.Path(__file__).parent.parent / 'sources/'
 
   contributions_list = get_valid_contributions()
