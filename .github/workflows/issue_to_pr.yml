@@ -38,7 +38,7 @@ jobs:
         run: |
           python -u scripts/parse_and_validate_properties_txt.py \
             "${{ contains(github.event.issue.labels.*.name, 'library') && 'library' || 
-                 contains(github.event.issue.labels.*.name, 'tools') && 'tool' ||
+                 contains(github.event.issue.labels.*.name, 'tool') && 'tool' ||
                  contains(github.event.issue.labels.*.name, 'mode') && 'mode' ||
                  contains(github.event.issue.labels.*.name, 'examples') && 'examples' }}" \
             "${{ fromJson(steps.parseIssue.outputs.payload)['Properties File URL'] }}"
