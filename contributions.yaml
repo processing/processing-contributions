@@ -7415,3 +7415,27 @@ contributions:
     https://github.com/TaroSchenker/processing-taros-tarot/releases/latest/download/TarosTarot.zip
   previousVersions:
   - 1.0.0
+- id: 324
+  status: VALID
+  dateAdded: 2027-01-02T05:29:05+0000
+  type: library
+  source: 
+    https://github.com/LaunchYay/processing-launch-sizes/releases/latest/download/LaunchSizes.txt
+  name: Launch Sizes
+  authors: '[LaunchYay](https://launchyay.com)'
+  url: https://github.com/LaunchYay/processing-launch-sizes
+  categories:
+  - I/O
+  - Utilities
+  sentence: Saves a sketch in the picture sizes that launch pages, directories 
+    and link previews ask for.
+  paragraph: 'The drawing is made anew at each size, so nothing is stretched or cut.
+    You can see each shape in the window first, add sizes of your own, and set how
+    heavy a file may be: what is too heavy as a PNG becomes a JPEG that fits.'
+  version: 1
+  prettyVersion: 1.0.0
+  minRevision: 0
+  maxRevision: 0
+  modes:
+  download: 
+    https://github.com/LaunchYay/processing-launch-sizes/releases/latest/download/LaunchSizes.zip
